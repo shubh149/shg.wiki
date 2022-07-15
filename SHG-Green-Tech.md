@@ -1,0 +1,2 @@
+SHG Green Tech Customize your business solutions. 
+[SHG Green Tech](https://shggreentech.com) is a team of expertise, rendering the turnkey Engineering, Procurement and Construction (EPC) solutions in the field of waste management, renewable energy, industrial complexes, power, metals and minerals, LNG infrastructure & such other integrated projects.
