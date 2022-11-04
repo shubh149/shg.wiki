@@ -1,0 +1,1 @@
+[Girnes](https://girnes.com), a part of SHG GreenTech is successfully acting as Manufacturer, Exporter and Wholesaler of Consumer goods which is primarily of kitchen utensils, cleaning products, home care & personal care products with various other Indian commodities and FMCG Products.
