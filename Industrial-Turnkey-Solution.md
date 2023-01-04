@@ -1,0 +1,1 @@
+SHG GreenTech introduced competitive & sustainable [Industrial turnkey projects](https://shggreentech.com/services/industrial-turnkey-projects) solutions with diversified expertise in industrial product & applications.
